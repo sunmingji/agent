@@ -1,0 +1,9 @@
+# PR-Agent 仓库级配置：模型 / 语言 / 运行信息
+# 完整可配置项见 pr_agent/settings/configuration.toml（只需要写你要覆盖的项）
+[config]
+model = "deepseek/deepseek-chat"
+fallback_models = []
+response_language = "zh-CN"
+
+# 在结果里附上 模型 / token / 耗时，方便和自研版做对比
+output_run_details = true
